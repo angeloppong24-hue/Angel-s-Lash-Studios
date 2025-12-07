@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Angel's Lash Studio</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+<h1>Angel Lash Studio</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="about.html">About</a>
+<a href="contact.html">Book Now</a>
+</nav>
+</header>
+
+
+<section class="hero">
+<h2>Enhance Your Beauty with Luxury Lash Extensions</h2>
+<p>Classic • Hybrid • Volume • Mega Volume</p>
+</section>
+
+
+<section class="content">
+<h3>Welcome to Angel Lash Studio</h3>
+<p>At Angel Lash Studio, we specialize in creating flawless lash extensions that elevate your natural beauty. Whether you love soft and subtle or bold and dramatic, we offer styles for every look.</p>
+
+
+<h3>Lash Extensions Overview (Bonus Feature)</h3>
+<div class="video-container">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IcBrr-BNSyk?si=nKcskjYPahtfmSGg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<footer>
+<p>© <span id="year"></span> Angel Lash Studio</p>
+<p><a href="mailto:youremail@example.com">Email Me</a> | <a href="https://www.vcu.edu" target="_blank">Visit VCU</a></p>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lash Services – Angel Lash Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Angel Lash Studio</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="about.html">About</a>
+<a href="contact.html">Book Now</a>
+</nav>
+</header>
+
+
+<section class="content">
+<h2>Lash Services</h2>
+<ul>
+<li><strong>Classic Lashes:</strong> Natural, soft, perfect for beginners.</li>
+<li><strong>Hybrid Lashes:</strong> A mix of classic + volume for a fuller look.</li>
+<li><strong>Volume Lashes:</strong> Fluffy, glamorous, and bold.</li>
+<li><strong>Mega Volume:</strong> Maximum drama and density.</li>
+</ul>
+</section>
+
+
+<footer>
+<p>© <span id="year"></span> Angel Lash Studio</p>
+</footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About – Angel Lash Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Angel Lash Studio</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="about.html">About</a>
+<a href="contact.html">Book Now</a>
+</nav>
+</header>
+
+
+<section class="content">
+<h2>About Angel Lash Studio</h2>
+<p>Angel Lash Studio is dedicated to providing safe, beautiful, long-lasting lash extensions using premium materials and clean practices. Our goal is to help you feel confident and stunning every day.</p>
+</section>
+
+
+<footer>
+<p>© <span id="year"></span> Angel Lash Studio</p>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Appointment – Angel Lash Studio</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+<h1>Angel Lash Studio</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="about.html">About</a>
+<a href="contact.html">Book Now</a>
+</nav>
+</header>
+
+
+<section class="content">
+<h2>Book an Appointment</h2>
+<form>
+<label>Name:</label>
+<input type="text" required>
+
+
+<label>Email:</label>
+<input type="email" required>
+
+
+<label>Choose Your Lash Style:</label>
+<select>
+<option>Classic</option>
+<option>Hybrid</option>
+<option>Volume</option>
+<option>Mega Volume</option>
+</select>
+
+
+<label>Message (optional):</label>
+<textarea></textarea>
+
+
+<label>
+<input type="checkbox"> I agree to the studio policies
+</label>
+
+
+<button type="submit">Submit</button>
+</form>
+</section>
+
+
+<footer>
+<p>© <span id="year"></span> Angel Lash Studio</p>
+</footer>
+</body>
+</html>
+
